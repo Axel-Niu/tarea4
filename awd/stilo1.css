@@ -1,0 +1,37 @@
+.padre{
+    background-color: rgb(151, 233, 206);
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns:1fr 1fr 2fr ;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas:"titulo titulo titulo"
+                        "menus  menus  menus"
+                        "car1   car2   carr"
+                        "pie    pie    pie ";
+}
+.titulo{
+    background-color: navajowhite;
+    grid-area: titulo;
+    padding: 10px;
+    text-align: center;
+}
+.menus{
+    background-color: orange;
+    grid-area: menus;
+}
+.car1{
+    background-color: orange;
+    grid-area: car1;
+}
+.car2{
+    background-color: orange;
+    grid-area: car2;
+}
+.carr{
+    background-color: orange;
+    grid-area: carr;
+}
+.pie{
+    background-color: navajowhite;
+    grid-area: pie;
+}
